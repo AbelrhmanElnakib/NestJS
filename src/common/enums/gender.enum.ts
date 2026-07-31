@@ -1,4 +1,4 @@
 export enum GenderEnum {
-  male = 'male',
-  female = 'female',
+  male = 0,
+  female = 1,
 }

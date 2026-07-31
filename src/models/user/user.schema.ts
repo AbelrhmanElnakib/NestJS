@@ -1,23 +1,25 @@
-import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
-import { Types } from 'mongoose';
+import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
+import { Types } from "mongoose";
 
 @Schema({ timestamps: true, discriminatorKey: 'role' })
 export class User {
-  _id: Types.ObjectId;
+  _id!: Types.ObjectId  ;
 
-  @Prop({ type: String, required: true, minLength: 2, maxLength: 20 })
-  userName: string;
+  @Prop({ type: String, required: true, minlength: 2, maxlength: 20 })
+  username!: string;
 
   @Prop({
     type: String,
   })
-  password: string;
+  password!: string;
 
   @Prop({ type: String, required: true, unique: true })
-  email: string;
+  email!: string;
 
   @Prop({ type: String })
-  PhoneNumber: string;
+  phoneNumber!: string;
+
+ 
 }
 
 export const UserSchema = SchemaFactory.createForClass(User);

@@ -1,5 +1,8 @@
 import { SetMetadata } from '@nestjs/common';
-export const IS_PUBLIC = 'is_public';
+
+export const IS_PUBLIC = 'IS_PUBLIC';
+
 export const IsPublic = () => {
+
   return SetMetadata(IS_PUBLIC, true);
 };

@@ -1,4 +1,4 @@
-export enum SYS_Provider {
-    google='google',
-    system='system'
+export enum ProviderEnum {
+  google = 'google',
+  system = 'system',
 }
